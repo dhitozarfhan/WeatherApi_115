@@ -1,0 +1,14 @@
+{
+    "name": "weather-indonesia-open-api",
+    "version": "1.0.0",
+    "description": "University Final Project - 3-Tier Architecture Weather Indonesian Open API",
+    "scripts": {
+        "install:all": "cd backend && npm install && cd ../frontend && npm install",
+        "dev:backend": "cd backend && npm start",
+        "dev:frontend": "cd frontend && npm run dev",
+        "start": "npx concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
